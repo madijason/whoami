@@ -1,327 +1,140 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jason Madi - Développeur</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Jason Madi | Développeur & AI Enthusiast</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico">
+    <style>
+        body { font-family: 'Source Code Pro', monospace; }
+    </style>
 </head>
-<body>
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
-
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="nav-logo">JM</a>
-            <div class="nav-menu">
-                <a href="#home" class="nav-link">Accueil</a>
-                <a href="#about" class="nav-link">À propos</a>
-                <a href="#skills" class="nav-link">Compétences</a>
-                <a href="#projects" class="nav-link">Projets</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
+<body class="bg-gray-950 text-gray-100">
+    <!-- Header -->
+    <header class="p-6 bg-gradient-to-r from-purple-900 via-blue-900 to-gray-900 shadow-lg">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
+            <a href="#" class="font-bold text-2xl md:text-3xl tracking-tight text-white flex items-center">
+                <i class="fas fa-terminal mr-2"></i> Jason Madi
+            </a>
+            <nav class="mt-4 md:mt-0">
+                <ul class="flex space-x-6">
+                    <li><a href="#projects" class="hover:text-purple-400 transition-colors">Projets</a></li>
+                    <li><a href="#about" class="hover:text-purple-400 transition-colors">À propos</a></li>
+                    <li><a href="#contact" class="hover:text-purple-400 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <span class="hero-subtitle">Salut, je suis</span>
-                <h1 class="hero-title">Jason Madi</h1>
-                <h2 class="hero-role">Étudiant en Informatique</h2>
-                <p class="hero-description">
-                    Passionné de tech depuis plus de 10 ans.<br>
-                    J'aime créer des choses et aider les autres grâce à la technologie.<br>
-                    <strong>BAC 1 Informatique - HelHa</strong>
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">Voir mes projets</a>
-                    <a href="https://github.com/madijason" class="btn btn-outline" target="_blank">GitHub</a>
-                </div>
+    </header>
+    <!-- Hero -->
+    <section class="py-16 flex flex-col items-center justify-center text-center bg-gray-950">
+        <h1 class="text-4xl md:text-5xl font-extrabold mb-3 bg-gradient-to-r from-purple-400 via-blue-400 to-purple-400 text-transparent bg-clip-text">
+            Étudiant en informatique passionné par l’IA et la génération de contenu.
+        </h1>
+        <p class="text-xl opacity-85 mb-6">
+            Je transforme des prompts en réalité et explore de nouvelles frontières avec les LLM, la génération d’images et de vidéos.
+        </p>
+        <a href="#projects" class="px-6 py-2 bg-purple-600 rounded text-white font-semibold hover:bg-purple-700 transition-colors">
+            Voir mes projets
+        </a>
+    </section>
+    <!-- About -->
+    <section id="about" class="py-16 bg-gray-900">
+        <div class="container mx-auto flex flex-col md:flex-row items-center md:items-start md:space-x-8">
+            <div class="flex-1 mb-8 md:mb-0">
+                <img src="https://avatars.githubusercontent.com/u/66530748?v=4" alt="Jason Madi Photo" class="w-40 h-40 rounded-full mx-auto shadow-lg border-4 border-purple-800">
             </div>
-            <div class="hero-visual">
-                <div class="code-block">
-                    <div class="code-header">
-                        <div class="dots">
-                            <span></span>
-                            <span></span>
-                            <span></span>
-                        </div>
-                        <span class="code-title">aboutMe.cs</span>
-                    </div>
-                    <div class="code-content">
-                        <div class="code-line">
-                            <span class="keyword">public class</span> 
-                            <span class="class-name">Developer</span>
-                            <span class="bracket">{</span>
-                        </div>
-                        <div class="code-line indent">
-                            <span class="keyword">string</span> 
-                            <span class="variable">name</span> 
-                            <span class="operator">=</span> 
-                            <span class="string">"Jason Madi"</span><span class="semicolon">;</span>
-                        </div>
-                        <div class="code-line indent">
-                            <span class="keyword">string</span> 
-                            <span class="variable">school</span> 
-                            <span class="operator">=</span> 
-                            <span class="string">"HelHa"</span><span class="semicolon">;</span>
-                        </div>
-                        <div class="code-line indent">
-                            <span class="keyword">string</span> 
-                            <span class="variable">currentProject</span> 
-                            <span class="operator">=</span> 
-                            <span class="string">"adump"</span><span class="semicolon">;</span>
-                        </div>
-                        <div class="code-line indent">
-                            <span class="keyword">int</span> 
-                            <span class="variable">experience</span> 
-                            <span class="operator">=</span> 
-                            <span class="number">10</span><span class="semicolon">;</span>
-                        </div>
-                        <div class="code-line">
-                            <span class="bracket">}</span>
-                        </div>
-                    </div>
-                </div>
+            <div class="flex-2 text-left">
+                <h2 class="text-3xl font-bold mb-4 text-purple-400">Présentation</h2>
+                <p class="mb-2">Actuellement étudiant en informatique à la <span class="font-semibold">HelHa de Mons</span>. Je ne me contente pas de coder, j’expérimente à la pointe de l’intelligence artificielle et intègre des modèles génératifs (LLM, images, vidéos) dans des workflows réels.</p>
+                <p class="mb-2">Enthousiaste des solutions cloud, open source et du monde Huawei. Je partage également mes découvertes et expériences via ce site.</p>
+                <ul class="list-disc ml-6 mt-3 text-purple-300">
+                    <li>Framepack, HiDream, LM Studio enthusiast.</li>
+                    <li>Fan de l’écosystème Huawei (MateBook D16, Pura 70, Watch Fit 4 Pro, Freebuds 6, etc).</li>
+                </ul>
             </div>
         </div>
     </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">À propos</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="about-grid">
-                <div class="about-text">
-                    <h3>👨‍🎓 Mes études</h3>
-                    <p>
-                        Actuellement en <strong>BAC 1 Informatique</strong> à <strong>HelHa</strong>. 
-                        Cette formation me permet d'approfondir mes connaissances théoriques et pratiques 
-                        en développement logiciel.
-                    </p>
-                    
-                    <h3>💡 Ma philosophie</h3>
-                    <p>
-                        Ce qui me motive le plus, c'est la possibilité d'aider tout le monde 
-                        grâce aux solutions technologiques que nous créons. J'aime partir de zéro 
-                        pour bien comprendre chaque aspect des projets.
-                    </p>
-                    
-                    <h3>🚀 Mon expertise</h3>
-                    <p>
-                        Spécialisé dans le développement C# et la gestion de systèmes, 
-                        j'ai notamment développé <strong>adump</strong>, un logiciel de gestion 
-                        pour l'Active Directory.
-                    </p>
-                </div>
-                <div class="about-stats">
-                    <div class="stat">
-                        <span class="stat-number">10+</span>
-                        <span class="stat-label">Années de passion</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">5</span>
-                        <span class="stat-label">Langages maîtrisés</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">2023</span>
-                        <span class="stat-label">Début adump</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Compétences</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Frontend</h3>
-                    <div class="skill-items">
-                        <div class="skill-item expert">
-                            <span class="skill-name">HTML & CSS</span>
-                            <span class="skill-level">Expert</span>
-                        </div>
-                        <div class="skill-item intermediate">
-                            <span class="skill-name">JavaScript</span>
-                            <span class="skill-level">Intermédiaire</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Backend</h3>
-                    <div class="skill-items">
-                        <div class="skill-item expert">
-                            <span class="skill-name">C#</span>
-                            <span class="skill-level">Expert</span>
-                        </div>
-                        <div class="skill-item advanced">
-                            <span class="skill-name">VB.NET</span>
-                            <span class="skill-level">Avancé</span>
-                        </div>
-                        <div class="skill-item intermediate">
-                            <span class="skill-name">Python</span>
-                            <span class="skill-level">Intermédiaire</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Outils & Systèmes</h3>
-                    <div class="tools-grid">
-                        <div class="tool-item" data-tool="git">
-                            <div class="tool-icon">🌿</div>
-                            <span class="tool-name">Git</span>
-                            <div class="tool-desc">Contrôle de version</div>
-                        </div>
-                        <div class="tool-item" data-tool="docker">
-                            <div class="tool-icon">🐳</div>
-                            <span class="tool-name">Docker</span>
-                            <div class="tool-desc">Conteneurisation</div>
-                        </div>
-                        <div class="tool-item" data-tool="vs">
-                            <div class="tool-icon">💻</div>
-                            <span class="tool-name">Visual Studio</span>
-                            <div class="tool-desc">IDE de développement</div>
-                        </div>
-                        <div class="tool-item" data-tool="ad">
-                            <div class="tool-icon">🏢</div>
-                            <span class="tool-name">Active Directory</span>
-                            <div class="tool-desc">Gestion des identités</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Projets</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="projects-grid">
-                <div class="project-card featured">
-                    <div class="project-header">
-                        <h3>🗂️ adump</h3>
-                        <div class="project-links">
-                            <a href="https://github.com/madijason/adump" class="project-link" target="_blank" title="Voir sur GitHub">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.75..."/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        <strong>Logiciel de gestion pour l'Active Directory</strong> développé en C#. 
-                        Permet aux administrateurs réseau de gérer efficacement les utilisateurs, 
-                        les groupes et les ressources. Fonctionnalités : création/modification/suppression 
-                        d'utilisateurs et groupes, gestion des permissions, génération de rapports.
-                    </p>
-                    <div class="project-features">
-                        <ul>
-                            <li>✅ Gestion complète des utilisateurs AD</li>
-                            <li>✅ Gestion des groupes de sécurité</li>
-                            <li>✅ Attribution de permissions</li>
-                            <li>✅ Génération de rapports</li>
-                        </ul>
-                    </div>
-                    <div class="project-tech">
-                        <span class="tech-tag primary">C#</span>
-                        <span class="tech-tag">Active Directory</span>
-                        <span class="tech-tag">Visual Studio</span>
-                    </div>
-                    <div class="project-stats">
-                        <span class="stat-item">📅 Septembre 2023</span>
-                        <span class="stat-item">🔄 Dernière MAJ: Janvier 2025</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>🖥️ WeaveOS</h3>
-                        <div class="project-links">
-                            <a href="https://github.com/madijason/WeaveOS" class="project-link" target="_blank" title="Voir sur GitHub">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.75..."/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        Projet en développement - Détails à venir.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag primary">C#</span>
-                    </div>
-                    <div class="project-stats">
-                        <span class="stat-item">📅 Mai 2025</span>
-                        <span class="stat-item">🔄 Dernière MAJ: Mai 2025</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>💻 silverdesk</h3>
-                        <div class="project-links">
-                            <a href="https://github.com/madijason/silverdesk" class="project-link" target="_blank" title="Voir sur GitHub">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.75..."/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                    <p class="project-description">
-                        <strong>SilverDesk</strong> - Environnement Windows alternatif conçu pour rendre l'informatique accessible aux personnes âgées. Interface simplifiée et intuitive remplaçant le bureau Windows traditionnel.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag primary">C#</span>
-                        <span class="tech-tag">Windows</span>
-                    </div>
-                    <div class="project-stats">
-                        <span class="stat-item">📅 Octobre 2025</span>
-                        <span class="stat-item">🔄 Dernière MAJ: Octobre 2025</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="contact-content">
-                <h2>Travaillons ensemble</h2>
-                <p>Vous avez un projet en tête ? Contactez-moi !</p>
-                <div class="contact-links">
-                    <a href="mailto:votre.email@example.com" class="contact-item">
-                        <div class="contact-icon">✉️</div>
-                        <span>Email</span>
+    <!-- Projects -->
+    <section id="projects" class="py-16 bg-gradient-to-br from-gray-950 via-gray-900 to-purple-900">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-purple-300 mb-10 text-center">Projets récents</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-6 rounded-lg shadow-xl">
+                    <h3 class="text-2xl font-semibold mb-2 text-purple-400">Site Portfolio</h3>
+                    <p class="mb-3">Déploiement sur GitHub Pages, UI responsive utilisant Tailwind CSS & animations modernes.</p>
+                    <a href="https://madijason.github.io/whoami/" class="text-purple-300 hover:text-white" target="_blank">
+                        Voir sur GitHub Pages
                     </a>
-                    <a href="https://github.com/madijason" class="contact-item" target="_blank">
-                        <div class="contact-icon">🐙</div>
-                        <span>GitHub</span>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg shadow-xl">
+                    <h3 class="text-2xl font-semibold mb-2 text-purple-400">Prompt Engineering</h3>
+                    <p class="mb-3">Optimisation de prompts pour LLM, automations et gestion via LM Studio et HiDream.</p>
+                    <a href="#" class="text-purple-300 hover:text-white">
+                        Plus d'infos prochainement
+                    </a>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg shadow-xl">
+                    <h3 class="text-2xl font-semibold mb-2 text-purple-400">Expérimentations Génératives</h3>
+                    <p class="mb-3">Application du Text-to-Image, Text-to-Video dans des cas concrets via FramePack, HiDream, LM Studio.</p>
+                    <a href="#" class="text-purple-300 hover:text-white">
+                        Plus d'infos prochainement
                     </a>
                 </div>
             </div>
         </div>
     </section>
-
-    <script src="script.js"></script>
+    <!-- Contact -->
+    <section id="contact" class="py-16 bg-gray-950">
+        <div class="container mx-auto flex flex-col md:flex-row space-y-10 md:space-y-0 md:space-x-16 items-center md:items-start">
+            <div class="flex-1">
+                <h2 class="text-3xl font-bold mb-4 text-purple-400">Contact</h2>
+                <p class="mb-3">Pour toute question, collaboration ou simple échange autour de l’IA et l’innovation :</p>
+                <ul class="mb-4">
+                    <li class="mb-2"><i class="fas fa-envelope mr-2 text-purple-300"></i> <a href="mailto:jason.madi@outlook.com">jason.madi@outlook.com</a></li>
+                    <li class="mb-2"><i class="fab fa-github mr-2 text-purple-300"></i> <a href="https://github.com/madijason">GitHub</a></li>
+                </ul>
+            </div>
+            <div class="flex-1">
+                <form action="mailto:jason.madi@outlook.com" method="POST" enctype="text/plain" class="bg-gray-900 p-6 rounded-lg shadow-xl">
+                    <div class="mb-4">
+                        <label for="name" class="block mb-2">Nom</label>
+                        <input type="text" id="name" name="name" class="w-full p-2 rounded bg-gray-950 text-white border-2 border-purple-700 focus:outline-none focus:border-purple-400">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block mb-2">Email</label>
+                        <input type="email" id="email" name="email" class="w-full p-2 rounded bg-gray-950 text-white border-2 border-purple-700 focus:outline-none focus:border-purple-400">
+                    </div>
+                    <div class="mb-4">
+                        <label for="message" class="block mb-2">Message</label>
+                        <textarea id="message" name="message" rows="4" class="w-full p-2 rounded bg-gray-950 text-white border-2 border-purple-700 focus:outline-none focus:border-purple-400"></textarea>
+                    </div>
+                    <button type="submit" class="px-4 py-2 bg-purple-600 rounded text-white font-semibold hover:bg-purple-700 transition-colors">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8">
+        <div class="container mx-auto text-center">
+            <div class="mb-4">
+                <ul class="flex justify-center space-x-4 text-lg">
+                    <li>
+                        <a href="#" class="hover:text-white transition-colors"><i class="fab fa-github mr-1"></i> GitHub</a>
+                    </li>
+                    <li>
+                        <a href="#" class="hover:text-white transition-colors"><i class="fab fa-linkedin mr-1"></i> LinkedIn</a>
+                    </li>
+                </ul>
+            </div>
+            <hr class="my-6 border-gray-800 sm:mx-auto lg:my-8" />
+            <span class="block text-sm text-gray-500 sm:text-center">© 2025 Jason Madi. All Rights Reserved.</span>
+        </div>
+    </footer>
 </body>
 </html>
